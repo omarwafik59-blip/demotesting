@@ -1,4 +1,4 @@
-package utilities;
+package com.utilities;
 
 import com.aventstack.extentreports.ExtentReports;
 import com.aventstack.extentreports.ExtentTest;
