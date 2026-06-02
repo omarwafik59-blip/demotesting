@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Regression Suite">
+
+    <test name="All Tests">
+
+        <classes>
+
+            <class name="demo.firsttest"/>
+
+            <class name="demo.FourthTest"/>
+
+            <class name="demo.FifthTest"/>
+
+            <class name="demo.SixthTest"/>
+
+            <class name="demo.TheardTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
