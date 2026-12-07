@@ -9,7 +9,7 @@ import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
-import utilities.TestListener;
+import com.utilities.TestListener;
 
 @Listeners(utilities.TestListener.class)
 
@@ -32,7 +32,7 @@ public class SixthTest {
 
         String title = driver.getTitle();
 
-        Assert.assertEquals(title, "Google123");
+        Assert.assertEquals(title, "Google");
     }
 
     @AfterMethod

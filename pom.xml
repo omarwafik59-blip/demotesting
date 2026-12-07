@@ -56,6 +56,16 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.2.5</version>
+                <configuration>
+                    <!-- The Facebook login classes need a real account and a network that
+                         Facebook does not block, so they are kept in the repo as examples
+                         and are not part of the automated run. Run them by hand with
+                         -Dsurefire.excludes= if you want them. -->
+                    <excludes>
+                        <exclude>**/FourthTest.java</exclude>
+                        <exclude>**/FifthTest.java</exclude>
+                    </excludes>
+                </configuration>
             </plugin>
 
         </plugins>
